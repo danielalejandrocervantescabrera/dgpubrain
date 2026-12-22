@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="logo.png" alt="DGPUBrain synthetic substrate" width="700">
+</p>
+
+<h1 align="center">DGPUBrain</h1>
+
 # DGPUBrain
 
 GPU-accelerated discontinuous Galerkin solver for
