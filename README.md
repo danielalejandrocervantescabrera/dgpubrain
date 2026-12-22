@@ -91,3 +91,8 @@ Three-Dimensional Axonal Tissue.
 
 Daniel A. Cervantes-Cabrera and Miguel A. Moreles-Vazquez.
 
+
+## High-performance computing: LANCAD / Yoltla
+
+Compilation and SLURM submission scripts for the Yoltla GPU
+cluster are available in [scripts/lancad](scripts/lancad/README.md).
